@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilgilendirme Sitesi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">BİLGİ SİTESİ</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Anasayfa</a></li>
+                <li class="nav-item"><a href="#blog" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">Hakkımızda</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header id="home">
+            <h1>✨ Bilgilendirme Sitesi ✨</h1>
+            <p>Teknolojide bilgi güçtür. Tıkla, öğren, ilerlemeye devam et...</p>
+        </header>
+
+        <main>
+            <div class="info-section">
+                <div class="info-header" onclick="toggleInfo(this)">
+                    <h2>📚 Web Tasarımı</h2>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="info-content">
+                    <p>Web tasarımı, internet siteleri ve uygulamaların görsel, işlevsel ve kullanıcı dostu olarak oluşturulması sürecidir. Günümüzde web tasarımı yalnızca estetik bir kaygı değildir; aynı zamanda işlevsellik, performans ve erişilebilirlik de dahil olmak üzere birçok faktörü kapsayan karmaşık bir alandır. HTML, sayfanın yapısını ve içeriğini tanımlarken, CSS tasarımı ve düzeni yönetir ve JavaScript etkileşim sağlar. Web tasarımcılar, farklı cihazlar ve tarayıcılarda tutarlı bir deneyim sunmalıdır. Kullanıcı deneyimi optimize edilmeli, sayfalar hızlı yüklenmelidir ve mobil cihazlarda mükemmel görünmelidir. Başarılı bir web tasarımı, ziyaretçilerin siteyi kolayca navigasyon etmesini, istediği bilgilere hızlı ve etkili bir şekilde ulaşmasını sağlar ve kullanıcı memnuniyetini artırır. Renkler, tipografi, boşluk kullanımı ve görsel hiyerarşi gibi tasarım elemanları dikkatli bir şekilde seçilmelidir.</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-header" onclick="toggleInfo(this)">
+                    <h2>💻 Yazılım Geliştirme</h2>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="info-content">
+                    <p>Yazılım geliştirme, kullanıcıların ihtiyaçlarını karşılamak ve sorunları çözmek için bilgisayar programları yazma ve sürdürme sürecidir. Bu karmaşık süreç, gereksinimlerin analizi, tasarım, kodlama, kapsamlı test ve uzun vadeli bakım gibi birçok aşamayı içerir. Python, Java, C++, JavaScript, Go ve Rust gibi birçok programlama dili vardır ve her birinin kendine özgü güçlü yönleri, zayıflıkları ve ideal kullanım alanları bulunmaktadır. Yazılım geliştirme ekipleri, yazılımcılar, test uzmanları, proje yöneticileri ve tasarımcılardan oluşur ve başarılı bir ürün için sıkı işbirliği yapmalıdır. Kalite kontrol, performans iyileştirmesi ve güvenlik her aşamada kontrol edilmelidir. Yazılım geliştirme, günümüzde teknoloji dünyasının merkezinde yer almakta ve hemen hemen tüm endüstrilerde, finans, sağlık, eğitim, ulaştırma ve e-ticaret gibi alanlarda kullanılmaktadır.</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-header" onclick="toggleInfo(this)">
+                    <h2>🌐 İnternet ve Ağlar</h2>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="info-content">
+                    <p>İnternet, dünya çapında milyonlarca bilgisayar, sunucu ve cihazın birbirine bağlı olduğu kütlesel bir ağdır. Bu devasa ağ altyapısı, insanların ve makinelerin anlık olarak iletişim kurmasını, bilgi paylaşmasını ve işbirliği yapmasını mümkün kılmaktadır. TCP/IP protokolleri, internette veri iletişiminin temelini oluşturur ve iki bilgisayar arasında güvenilir veri aktarımı sağlar. HTTP ve HTTPS protokolleri özellikle web trafiğini yönetir; HTTPS, veri aktarımını şifreleyen güvenli bir versiyondur. DNS sistemi, insanlar tarafından okunan web adreslerini (örneğin, www.example.com) bilgisayarların anlayabileceği IP adreslerine çevirip kullanıcıları doğru sitelere yönlendirir. Ağ güvenliği çok kritik bir konudur çünkü her gün milyonlarca saldırı ve tehdit İnternet üzerinde dolaşmaktadır. Firewall, antivirüs yazılımı, güvenli şifreleme ve düzenli güvenlik güncellemeleri bu tehditlere karşı korunmak için gereklidir.</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-header" onclick="toggleInfo(this)">
+                    <h2>🗄️ Veritabanları</h2>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="info-content">
+                    <p>Veritabanı, organize bir şekilde saklanan ve yönetilen geniş veri koleksiyonudur. Veritabanları, işletmelerin müşteri bilgileri, ürün envanteri, satış işlemleri ve daha birçok kritik bilgiyi depolamak ve erişmek için kullanılır. SQL (Structured Query Language), veritabanı sorgulaması için standart dildir ve neredeyse tüm veritabanı sistemlerinde kullanılır. MySQL, PostgreSQL, Oracle, Microsoft SQL Server ve MongoDB gibi birçok popüler veritabanı yönetim sistemi vardır. Her birinin farklı özellikleri, performans karakteristikleri ve ideal kullanım senaryoları bulunmaktadır. Veri güvenliği en üst önceliklerden biridir; veritabanları şifreleme, erişim kontrolleri ve düzenli yedekleme ile korunmalıdır. Hızlı veri erişimi sağlamak için indeksler ve sorgu optimizasyonu kullanılır. Veritabanı yönetimi, CRUD işlemleri (Create, Read, Update, Delete) ve kompleks sorguların yönetimini içerir.</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-header" onclick="toggleInfo(this)">
+                    <h2>🔐 Siber Güvenlik</h2>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="info-content">
+                    <p>Siber güvenlik, dijital sistemleri, ağları ve veri tabanlarını yetkisiz erişim, veri hırsızlığı ve diğer saldırılardan koruma bilimi ve uygulamalarıdır. Günümüzde siber tehditler giderek sofistike hale gelmekte ve işletmeler için muazzam bir risk oluşturmaktadır. Güçlü şifreler, en az sekiz karakter içermeli ve büyük harf, küçük harf, rakam ve özel karakterleri birleştirmelidir. İşletim sistemi ve yazılımlar düzenli olarak güncellenmelidir çünkü güncellemeler genellikle güvenlik açıklarını kapatır. Firewall, ağ trafiğini izleyerek ve kontrol ederek istenmeyenleri engeller. Antivirüs yazılımı, bilgisayarları kötü amaçlı yazılımlardan korur. Sosyal mühendislik, hackerların insanları kandırarak hassas bilgi açıklamasına ikna etmeye çalışmasıdır. İki faktörlü kimlik doğrulama, şifre güvenliğine ekstra bir koruma katmanı ekler. Düzenli yedekleme, veri kaybı durumunda kurtarma sağlar.</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-header" onclick="toggleInfo(this)">
+                    <h2>🤖 Yapay Zeka</h2>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="info-content">
+                    <p>Yapay Zeka (AI), bilgisayarların ve makinelerin insan benzeri akıllı davranış gösterebilme yeteneğidir. Makine öğrenmesi, yapay zekanın önemli bir alt alanıdır ve sistemlerin verilerden öğrenerek kendi performansını iyileştirmesi anlamına gelir. Derin ağlar (neural networks), karmaşık verilerdeki desenleri ve ilişkileri bulabilir ve tanıyabilir. Görüntü tanıma, doğal dil işleme, ses tanıma ve tahmin gibi birçok alanda yapay zeka başarılı uygulamalar göstermektedir. Chatbotlar, müşteri hizmetlerinde insanlar gibi konuşan programlardır. İşletmeler, Yapay Zekayi hızla benimsemektedir çünkü maliyetleri azaltır, verimliliği artırır ve karar vermeyi iyileştirir. Sağlık sektöründe hastalıkları teşhis etmede, finansta dolandırıcılık tespitinde ve üretimde kalite kontrolünde yapay zeka kullanılmaktadır. Etik kaygılar, veri gizliliği ve algoritma taraflılığı, yapay zekanın sorunlu yönleridir.</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-header" onclick="toggleInfo(this)">
+                    <h2>☁️ Bulut Bilişim</h2>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="info-content">
+                    <p>Bulut bilişim, İnternet üzerinden talep halinde bilgisayar kaynaklarına (sunucu, depolama alanı, veritabanı, yazılım) erişim sağlayan bir modeldir. İşletmeler artık pahalı fiziksel sunucular satın almak ve bakımını yapmak zorunda değildir; bunun yerine bu kaynakları İnternet üzerinden kiralayabilir. Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform ve Alibaba Cloud gibi büyük sağlayıcılar, ölçeklenebilir, güvenilir ve uygun fiyatlı çözümler sunarlar. Bulut bilişim, maliyetleri önemli ölçüde azaltır çünkü işletmeler yalnızca kullandıkları kaynaklar için ödeme yapar. Ölçeklenebilirlik kolayca sağlanır; işletme büyüyünce, gerekli kaynaklar hemen artırılabilir. Bulut, otomatik yedekleme, görülürlük ve hata toleransı sağlayarak veri güvenliğini ve işletme sürekliliğini artırır. SaaS (Software as a Service), PaaS (Platform as a Service) ve IaaS (Infrastructure as a Service) gibi farklı bulut hizmet modelleri vardır.</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-header" onclick="toggleInfo(this)">
+                    <h2>📱 Mobil Uygulamalar</h2>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="info-content">
+                    <p>Mobil uygulama, akıllı telefon veya tablet gibi taşınabilir cihazlarda çalışan yazılım programıdır. İOS için Swift ve Objective-C, Android için Kotlin ve Java kullanılan ana programlama dilleridir. React Native, Flutter ve Xamarin gibi çapraz platform araçları, geliştiricilerin bir kez kod yazıp birden çok platform için uygulaması dağıtmasını sağlar. Mobil uygulamalar, uygulamalar mağazalarında (Apple App Store, Google Play Store) yayınlanır ve dünya çapında milyonlarca kullanıcı tarafından indirilir. Başarılı mobil uygulamalar, sosyal medya, e-ticaret, finans, sağlık, eğitim ve eğlence gibi çeşitli alanlarda değer sağlarlar. Mobil uygulama geliştirme, masaüstü yazılımından farklıdır çünkü taşınabilir cihazların sınırlı kaynaklarını, değişken ağ koşullarını ve farklı ekran boyutlarını göz önünde bulundurmak gerekir. Mobil uygulamalar, push bildirimleri, konuma dayalı hizmetler ve cihaz donanımı (kamera, GPS, sensörler) ile etkileşim kurabilen güçlü özelliklere sahiptir.</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-header" onclick="toggleInfo(this)">
+                    <h2>🔄 DevOps</h2>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="info-content">
+                    <p>DevOps, yazılım geliştirme (Dev) ve bilişim işletme (Ops) takımlarının sıkı işbirliği yapması anlamına gelmektedir. DevOps kültürü, yazılım tasarımı ve dağıtımını hızlandırmaya ve kaliteyi artırmaya odaklanır. Otomasyon DevOps'un merkezinde yer alır; insan müdahalesi gerektiren tekrarlayan görevler otomatikleştirilir. Jenkins, GitLab CI/CD, Travis CI gibi araçlar, kod değişikliklerinin otomatik olarak test edilmesini ve dağıtılmasını sağlar. Docker, uygulamaları konteynerler içinde paketleyerek tutarlı bir çalışma ortamı sağlar. Kubernetes, bu konteynerları yönetir ve ölçeklendirir. Sürekli entegrasyon (CI), kod değişikliklerinin sık sık birleştirilmesini ve otomatik testler yapılmasını sağlar. Sürekli dağıtım (CD), test edilen kodu otomatik olarak üretim ortamına dağıtır. Infrastructure as Code (IaC), altyapıyı kod olarak yazarak tekrarlanabilir ve sürümü kontrol edilebilir hale getirir. Bu yaklaşım, yazılım dağıtım döngüsünü hızlandırır ve hataları azaltır.</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-header" onclick="toggleInfo(this)">
+                    <h2>📊 Veri Analizi</h2>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="info-content">
+                    <p>Veri analizi, büyük miktarda ham verileri toplayıp, temizleyip ve analiz ederek anlamlı sonuçlar ve işletme içgörüleri çıkarma sürecidir. Python, R, SQL ve Scala gibi programlama dilleri veri analizi için yaygın olarak kullanılır. NumPy, Pandas ve Scikit-learn gibi Python kütüphaneleri güçlü analiz özellikleri sağlar. Büyük veri analizi, petabyte ölçeğindeki devasa veri setlerinin işlenmesidir ve MapReduce, Hadoop ve Spark gibi teknolojiler gerektirir. Veri analizi, şirketlerin tüketici davranışını anlamasına, pazar trendlerini tanımlamasına ve stratejik kararlar almasına yardımcı olur. Görselleştirme, karmaşık verileri grafikler, tablolar ve haritalar aracılığıyla sunarak anlamayı ve iletişimi kolaylaştırır. Matplotlib, Tableau ve Power BI gibi araçlar etkili görselleştirmeler oluşturur. İstatistik bilgisi, veri analizi için kritiktir; ortalama, sapma, korelasyon ve regresyon gibi istatistiksel kavramlar sonuç çıkarma için gereklidir. Tahmin analitikleri, geçmiş verileri kullanarak gelecekteki olayları öngörmeye çalışır.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- BLOG BÖLÜMÜ -->
+        <section id="blog" class="blog-section">
+            <h2>📰 Blog</h2>
+            
+            <article class="blog-post">
+                <h3>🚀 Teknoloji Kariyer Yollarını Harita Çizme</h3>
+                <p class="blog-date">28 Haziran 2026 | Yazarı: Mert Can</p>
+                <p>Teknoloji sektörü, hızla gelişen ve çeşitli kariyer olanakları sunan dinamik bir alandır. Yazılım geliştirme, veri bilimi, yapay zeka mühendisliği, siber güvenlik, bulut mimarisi ve DevOps gibi birçok uzmanlaşma alanı vardır. Her alan, farklı beceriler, eğitim düzeyleri ve deneyim gereksinimleri sunmaktadır. Başlangıç seviyesi bir geliştirici, temel programlama bilgisi ile başlayıp zaman içinde kısıtlı etki alanına sahip olmayacaktır. Mentorluk, açık kaynak projelere katılım ve sürekli öğrenme, kariyer gelişiminin temel taşlarıdır. Deneyim kazandıkça, teknik liderlik, proje yönetimi veya başka alanlara geçiş yapabilirsiniz. Teknoloji dünyasında başarılı olmak için, sadece teknik beceriler değil, iletişim, problem çözme ve takım çalışması da önemlidir. Kendinize uygun bir yol haritası çizin, hedeflerinizi belirleyin ve adım adım ilerleyin. Unutmayın ki, teknoloji alanında bir uzman olmanız için mutlaka üniversite mezunu olmanız gerekmiyor; öz disiplin, meraklılık ve azim yeterlidir.</p>
+            </article>
+
+            <article class="blog-post">
+                <h3>💡 Açık Kaynak Yazılıma Katkı Yapmanın Gücü</h3>
+                <p class="blog-date">27 Haziran 2026 | Yazarı: Mert Can</p>
+                <p>Açık kaynak yazılım, kaynak kodunun herkese açık olduğu ve kişilerin katkı yapabileceği yazılımlardır. GitHub, GitLab, SourceForge gibi platformlarda binlerce açık kaynak proje bulunmaktadır. Açık kaynak projelere katkı yapma, profesyonel gelişim için harika bir yoldur. Herhangi bir proje üzerinde çalışarak, gerçek dünyada kod yazma deneyimi kazanırsınız, diğer geliştiricilerin kodunu inceleyebilirsiniz ve değerli geri bildirim alırsınız. Linux, Python, Node.js, React, Docker, Kubernetes ve daha pek çok popüler yazılım açık kaynaktır. Açık kaynak topluluğu, genellikle karşılıklı yardım ve işbirliğine dayalıdır. Başlangıç olarak, küçük hata fixleri veya dokümantasyon iyileştirmeleriyle başlayabilirsiniz. Pull request gönderirken, proje kalitatif standartlarına uygun kod yazın ve açık iletişim tutun. Açık kaynak katkılarınız, CV'nize yansıtıldığında, potansiyel işverenler için çok değerlidir çünkü bunlar sizin gerçek kod yazma yeteneğinizi gösterir. Ayrıca, açık kaynak projeler sayesinde binlerce insan yararlanabilir ve dünya çapında sorunları çözmeye yardımcı olabilirsiniz.</p>
+            </article>
+
+            <article class="blog-post">
+                <h3>🌍 Web Performansı: Hızlı Sitelerin Altın Kuralları</h3>
+                <p class="blog-date">26 Haziran 2026 | Yazarı: Mert Can</p>
+                <p>Bugün, internet kullanıcıları hızlı ve yanıt veren web sitelerini beklemektedir. Eğer siteniz yavaş yüklenirse, ziyaretçiler hemen ayrılır ve rakip sitelere giderler. Google, site hızını arama sonuçlarında sıralama faktörü olarak kullanmaktadır. Performans optimizasyonu, resim sıkıştırma, CSS ve JavaScript minification, caching stratejileri ve CDN kullanımından başlar. Lighthouse, PageSpeed Insights ve WebPageTest gibi araçlar, sitenizin performansını ölçmenize yardımcı olur. Resimler, sayfanın yükleme süresinin önemli bir bölümünü oluştururlar; WEBP formatı kullanmak ve responsive resimler sunmak önemlidir. Kritik render yolu (Critical Rendering Path) optimizasyonu, tarayıcının bir sayfayı çizdiğinde en önemli kaynaklara öncelik verilmesini sağlar. Service Workers, offline kullanıcılara hizmet sunabilir ve cache stratejilerini yönetebilir. Code splitting, uygulamayı daha küçük parçalara bölerek yalnızca gerekli kodu yükler. Lazy loading, görüntülenmiş olmayan resimleri sonraya ertelenir. Database query optimizasyonu, backend performansını iyileştiren kritik bir faktördür. İyi bir CDN seçimi, içeriği kullanıcılara coğrafi olarak daha yakın sunarak gecikmeyi azaltır. Web Vitals metriklerini izleyin: Largest Contentful Paint (LCP), First Input Delay (FID) ve Cumulative Layout Shift (CLS). Küçük iyileştirmeler yapılsa dahi, toplam olarak web sitenizin hızını önemli ölçüde artırabilir.</p>
+            </article>
+
+            <article class="blog-post">
+                <h3>🔧 Debugging Sanatı: Hataları Bulmanın ve Çözmenin Teknikleri</h3>
+                <p class="blog-date">25 Haziran 2026 | Yazarı: Mert Can</p>
+                <p>Her programcının hayatında debuggging vazgeçilmez bir beceridir. İyi bir debugger, iyi bir programcı kadar değerlidir. Hata ayıklama, problemi bulma, anlama ve çözme sürecidir. Tarayıcı geliştirici araçları (Developer Tools), JavaScript debugging için güçlü özellikler sunmaktadır. Console.log kullanmak basit ancak etkili bir debugging metodudur, fakat üretim kodunda yer almamalıdır. Breakpoint'ler, kodun belirli noktasında duraksamasını sağlayarak değişkenlerin o andaki değerlerini incelemenize izin verir. Step Over, Step Into, Step Out gibi adımlar, kod yürütülmesinde kontrol sağlar. Stack trace, hatanın nereden kaynaklandığını gösterir ve çağrı zincirini takip eder. Conditional breakpoints, belirli koşullar altında kodun durmasını sağlayarak başarısızlık senaryolarını hızlı bulur. Watch expressions, belirli değişkenleri izleyerek değişimlerini gözlemlemenizi sağlar. Network tab, HTTP istekleri ve yanıtlarını inceleyip performans sorunlarını belirler. Performance profiling, kodun hangi bölümlerinin en fazla zaman aldığını gösterir. Unit test yazma, hataları proaktif olarak bulmanın bir yoludur. Logging stratejisi, üretim ortamında sorunları teşhis etmek için kritikdir. Debugging, sadece hataları bulmak değil, kod kalitesini anlamak ve iyileştirmek için bir öğrenme aracıdır.</p>
+            </article>
+
+            <article class="blog-post">
+                <h3>📚 Efektif Öğrenme Yöntemleri: Yazılımcılar için Bitmez Çalışma Alanı</h3>
+                <p class="blog-date">24 Haziran 2026 | Yazarı: Mert Can</p>
+                <p>Teknoloji alanı hızla değiştiği için, yazılımcılar hayat boyu öğrenmeye doğru hareket etmelidir. Kurs izlemek, kitap okumak, blog yazıları okumak, podcast dinlemek ve pratik yapmak, çeşitli öğrenme yöntemleridir. Udemy, Coursera, Pluralsight ve Codecademy gibi platformlar, yapılandırılmış kurslar sunmaktadır. Dokümantasyon okumak, resmi kaynakları anlamak için çok önemlidir. YouTube'daki tutorial videolar, görsel öğrenenler için harikadır. Spaced repetition, bilgiyi uzun vadeli hafızada tutmaya yardımcı olan bir tekniktir. Active learning, bilgiyi pasif olarak tüketmek yerine onu kullanarak öğrenmektir. Proje tabanlı öğrenme, gerçek dünya problemlerini çözerek yeni teknolojileri öğrenmenin en etkili yoludur. Study groups, sosyal öğrenme ve motivasyonun korunmasını sağlar. Teaching others, kendinize öğrendiğiniz bilgiyi pekiştirmenin en iyi yoludur. Teknoloji konularını twitterda takip etmek, son gelişmeleri izlemenin hızlı bir yoludur. Uyku, düzenli egzersiz ve dinlenme de öğrenme kapasitesini etkiler. Kendine çok yüksek hedefler koymak yerine, küçük, başarılabilir hedefler koyun. Öğrenmeyi bir yolculuk olarak düşünün, gidişatı bir hedef değil.</p>
+            </article>
+        </section>
+
+        <!-- HAKKIMIZDA BÖLÜMÜ -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <h2>🌟 Hakkımızda</h2>
+                
+                <div class="about-content">
+                    <h3>Biz Kimiz?</h3>
+                    <p>Bilgilendirme Sitesi, teknoloji ve yazılım geliştirme konularında kapsamlı bilgiler sağlamak amacıyla kurulmuş bir platform olup, amacımız hem başlangıç seviyesi hem de ileri seviye profesyonellere faydalı içerik sunmaktır. Sitemizde, web tasarımı, yazılım geliştirme, yapay zeka, siber güvenlik, bulut bilişim ve daha birçok alanda uzman tarafından hazırlanan makaleler, rehberler ve blog yazıları bulabilirsiniz.</p>
+                    
+                    <h3>Misyonumuz</h3>
+                    <p>Teknoloji bilgisini herkes için accessible ve anlaşılabilir hale getirmek. Karmaşık teknik konseptleri, basit ve etkili bir şekilde açıklamak. Yazılım geliştirmenin başındakıları yolunda rehberlik ederken, deneyimli profesyonellere ileri düzeyde bilgiler sunmak. Türkçe dilinde kaliteli teknoloji içeriğinin eksikliğini gidermek.</p>
+                    
+                    <h3>Vizyon</h3>
+                    <p>Türkiye'nin en güvenilir ve en kapsamlı teknoloji bilgi kaynağı olmak. Yazılım geliştirme, yapay zeka, siber güvenlik ve diğer alanlarda mürekkepli yazılar yayınlamak. Topluluğumuzda etkin bir tartışma ve öğrenme ortamı yaratmak. Yeni nesil yazılımcılara ilham vermek ve onları desteklemek.</p>
+                    
+                    <h3>Neden Biz?</h3>
+                    <p>✓ <strong>Güvenilir Bilgiler:</strong> Tüm içeriklerimiz, endüstri uzmanları tarafından gözden geçirilir ve güncelleştirilir.</p>
+                    <p>✓ <strong>Kapsamlı Konu Alanı:</strong> Web'den yapay zekaya kadar geniş bir spektrumda bilgi sunuyoruz.</p>
+                    <p>✓ <strong>Pratik Rehberler:</strong> Teoriye ek olarak, gerçek dünya uygulamaları ve pratik örnekler sunuyoruz.</p>
+                    <p>✓ <strong>Sürekli Güncelleme:</strong> Teknoloji hızla değiştiği için, içeriklerimiz düzenli olarak güncelleştirilir.</p>
+                    <p>✓ <strong>Türkçe Destek:</strong> Türkçe konuşan yazılımcılara Türkçe içerik sunuyoruz, bu da öğrenmeyi kolaylaştırır.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Yapan: Mert Can. Her hak saklıdır.</p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleInfo(header) {
+            const section = header.parentElement;
+            section.classList.toggle('active');
+            
+            // İkonun döndürülmesi
+            const icon = header.querySelector('.toggle-icon');
+            icon.textContent = section.classList.contains('active') ? '−' : '+';
+        }
+    </script>
+</body>
+</html>
